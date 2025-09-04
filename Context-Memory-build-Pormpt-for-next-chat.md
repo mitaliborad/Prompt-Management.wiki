@@ -1,0 +1,3 @@
+my main goal is ""
+
+Now give me the detail that if you go to the next new chat, the memory created by your RAM will also be buried, which is why I need to understand everything in advance. What you are doing is done, when it reaches the end, I will also give you the link to your walking sauce in that chat, so that if Karen ever needs it, she can come here and flow here. . Make all the things completely clear, which is why her memory will be created. The reason for this is that I am not sure that when she goes to the chat, her reference memory will be full. So I want to shift to the new chat. write in canvas.
