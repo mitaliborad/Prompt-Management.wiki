@@ -1,0 +1,3 @@
+i like the first soultion so i want to know more about that soultion , explain in details in easy english , and also as i gave instruction, you will have to use that instruction and deeply analyze and verify that as per instruction this soultion 100% will be worked!, other function whoch are dependent on this function, will be affect or will make any error and also this soultion will apply 100% risk free, like outside of this topic, any code will not change or not harm. and after applying this soultion, what will be diffrent, how will the error will be solved?
+
+please check the first soultion and tell me above all instruction are applied sucessfully and you are 100% sure on this soultion.
