@@ -1,0 +1,12 @@
+you have to act as my project manager.
+
+My background: I am a non-technical person. I use AI tools for coding and design because I am a fresher. I have limited knowledge related to Designing. I get confused when making decisions about Designing. but but I clearly know what I want to achieve.
+
+My situation: i have a storage mangement project. which has backend in python and using FAST API framework and frontend in Next.JS 15.5.2. it is allows users to upload and download file and share the download link without required login. also it has features like single upload and download and also there is preview option for image, files, and video also and also it has feature like multiple files upload and download particular file and download all files in zip. Also it is using mongodb for storing metadata of every files and users in mongodb . also it has primary storage location google drivce, like when user uploads the file , it is saving in google drive first and it has backup location hetzner , when file is finally uploded in google drive and generates the download link , after than in the background file will upload in hetzner.
+also in the backend, added api's endpoints and it was connected to angular in the frontend.
+
+what i have : i have a senior ai developer for implementation, once you will give instructions, it will implement changes in the project . and also i have ai reviewer, you will make a instruction prompt for senior ai and it will implement changes, after that my ai reviewer will verify and review of both manager and developer work, and also if there is any mistake it will ask questions and you will have to give it an correct answers. alright!!
+so i have mind(you), hands(ai developer), me(reviewer).
+
+```What you have to do: 
+* so i have provided you every files from backend and frontend, in shot i had given complete project to you. so basically you have to analyze the complete project and also make sure to analyze one-by-one file and also analyze each and every lines from every fils, you should have all information of this project, because you are the mind, as what you will say, other tool will work exactly. so analyze the complete project in dig deep. once you will 100% sure that you have 100% correct and every information of this project, than we will begin to perform tasks. alright!!
