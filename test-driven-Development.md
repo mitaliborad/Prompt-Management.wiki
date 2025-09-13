@@ -66,9 +66,70 @@ for this task.
   - do not write any extra code or instructuion or information and also do not over engineering this task and also keep remember do only that i have asked to do, no extra word should use in this file.
   - also in the bottom of the file write remaining steps summary only.
   - so, create a detailed information prompt instruction for every tasks in the particular phase files, so i will give one step at a time for changes.
-
-
 - for your information i can tell you that we will do tdd based implementation like first of all it will make test file and will test according to the first task and after that will make implementation according to test file and after that it will test and when it will complete , than our task will completly working.
+
+
+
+
+
+
+
+now we will take one-by-one Task from the step-1 file and we will     
+
+    perform test driven Development one-by-one as i will give you one   
+  by
+    one test prompt and also keep remember so not perform anything      
+  else
+    outside to our prompt, so do only whcih i told you to do. okay!!    
+
+
+    here is task :
+
+    ### Task 1.1: Design CSV Database Structure
+
+    **Current Situation:**
+    ```python
+    # No CSV structure exists - all data is hard-coded
+    ```
+
+    **Changes Required:**
+    Create CSV file with product, keywords, and search terms
+  structure.
+
+    **Code to Add:**
+    ```python
+    # New file: products_database.csv
+    product,keywords,search_terms,description,link
+    "SEO Tools","seo,tools,optimization,rankings","seo
+    tools,optimization tools","Advanced SEO optimization
+    tools","https://example.com/seo-tools"
+    "Web Design","web design,website,development,ui","web design        
+    services,website development","Professional web design
+    services","https://example.com/web-design"
+    "Content Marketing","content,marketing,writing,articles","content   
+
+    marketing services,article writing","Expert content marketing       
+    solutions","https://example.com/content-marketing"
+    ```
+
+    **Dependencies Check:**
+    - No existing code depends on this structure (new feature)
+    - Safe to add without breaking changes
+
+    **Break Risk:**
+    - No break risk - this is a new file
+
+  - and here is tdd first step that you will have to perform :
+
+  ### Phase 1: RED - Write Failing Tests
+
+  #### Step 1: Define Requirements
+  **Human Action**: Clearly articulate what the code should do
+  ```
+  "I need a function that validates email addresses according to RFC    
+  5322 standards.
+  It should return true for valid emails and false for invalid ones."   
+  ``` 
   
 
 
