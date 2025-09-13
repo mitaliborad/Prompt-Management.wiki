@@ -1,4 +1,4 @@
-i am working on automation tool, and it has multiple features which   
+**i am working on automation tool, and it has multiple features which   
   are described in @CLAUDE.md , and also i want to improve some
   changes, so i had given first prompt @first_idea_prompt.md to the ai  
   analytics from second chat in the claude code. and after that it      
@@ -26,7 +26,7 @@ i am working on automation tool, and it has multiple features which
 
 
 
-great. now we will create a phase 1 file and break down phase in to   
+**great. now we will create a phase 1 file and break down phase in to   
   small steps. so create a md file for first phase:
   - current system analyze for this phase only.
   - break down this phase into small steps.
