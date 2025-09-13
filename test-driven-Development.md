@@ -74,7 +74,7 @@ for this task.
 
 
 
-now we will take one-by-one Task from the step-1 file and we will     
+**now we will take one-by-one Task from the step-1 file and we will     
 
     perform test driven Development one-by-one as i will give you one   
   by
@@ -136,3 +136,156 @@ now we will take one-by-one Task from the step-1 file and we will
 
 
 
+**#### Step 2: Generate Tests with Claude
+**Claude Prompt Template**:
+```
+"Implement TDD approach for [feature/function]:
+
+First, write comprehensive failing tests that cover:
+1. Happy path scenarios
+2. Edge cases and boundary conditions  
+3. Error handling scenarios
+4. Performance considerations
+5. Security implications
+
+Be explicit about TDD - I want you to write ONLY tests first, no implementation code.
+
+Target: [Technology Stack - e.g., React, Python, Java, etc.]
+Requirements: [Specific requirements and acceptance criteria]
+
+Generate tests that will clearly fail when run, demonstrating what needs to be implemented."
+```
+
+
+
+
+
+
+
+
+**#### Step 3: Verify Tests Fail
+**Claude Prompt**:
+```
+"Run the tests you just wrote and confirm they fail. 
+Do not write any implementation code yet - just verify the tests fail as expected.
+Show me the test output and explain why each test is failing."
+```
+
+
+
+
+#### Step 4: Commit Tests
+**Claude Prompt**:
+```
+"Commit the failing tests with a descriptive commit message.
+Use the format: 'feat: Add failing tests for [feature]
+
+- Test coverage for [specific scenarios]
+- Edge case testing included
+- Security considerations tested
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>'"
+```
+
+
+
+
+
+
+### Phase 2: GREEN - Write Implementation Code
+
+#### Step 5: Generate Implementation
+**Claude Prompt**:
+```
+"Now write the minimal implementation code needed to pass all the tests you created.
+
+Requirements:
+- Make only the minimum changes necessary to pass tests
+- Do not modify the tests - only implement the functionality
+- Follow best practices for [technology stack]
+- Include proper error handling and edge cases
+- Write clean, maintainable code
+
+After writing the code, run the tests to verify they pass.
+If any tests fail, adjust the implementation until all pass."
+```
+
+
+
+
+
+
+#### Step 6: Iterate Until Green
+**Claude Prompt**:
+```
+"The tests are still failing. Analyze the test failures and fix the implementation.
+
+Focus on:
+- Understanding why each test is failing
+- Making targeted fixes
+- Not breaking previously passing tests
+- Maintaining code quality
+
+Continue iterating until all tests pass."
+```
+
+
+
+
+
+
+
+### Phase 3: REFACTOR - Improve Code Quality
+
+#### Step 7: Refactor with Green Tests
+**Claude Prompt**:
+```
+"Now that all tests are passing, refactor the code to improve:
+
+1. Code organization and structure
+2. Performance and efficiency  
+3. Readability and maintainability
+4. Documentation and comments
+5. Best practices adherence
+
+Keep all tests green during refactoring. If any test fails, revert and try a different approach."
+```
+
+
+
+
+
+
+
+#### Step 8: Final Verification
+**Claude Prompt**:
+```
+"Verify the final implementation:
+1. Run all tests to ensure they pass
+2. Check code coverage meets requirements (typically 80%+)
+3. Verify performance is acceptable
+4. Confirm security best practices are followed
+5. Validate against original requirements
+
+Provide a summary of what was implemented and any recommendations for improvement."
+```
+
+
+
+
+
+
+#### Step 9: Commit Implementation
+**Claude Prompt**:
+```
+"Commit the working implementation with a comprehensive commit message:
+
+feat: Implement [feature]
+
+- Core functionality implementation
+- Edge case handling
+- Error management
+- Performance optimizations
+- Security considerations
